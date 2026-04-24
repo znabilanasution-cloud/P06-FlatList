@@ -2,7 +2,7 @@
 
 ## Nama & NIM
 - Nama: Zakiah Nabila Nasution
-- NIM:  [NIM Kamu]
+- NIM:  243303621291
 
 ## Fitur yang Diimplementasikan
 - [x] FlatList dengan 12+ produk
